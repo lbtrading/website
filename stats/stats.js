@@ -81,7 +81,7 @@
     setText("rebate", displayValue(data.rebate, toMoney));
     setText("incentive", displayValue(data.incentive, toMoney));
 
-    setText("sharpe", displayValue(data.sharpe_ratio, toStr));
+    setText("sharpe", displayValue(data.sharpe_ratio, n => n.toFixed(2)));
   }
 
   async function loadStats(jsonPath) {
